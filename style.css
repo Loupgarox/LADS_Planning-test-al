@@ -1,0 +1,133 @@
+/* Global style */
+body {
+    font-family: 'Inter', sans-serif;
+    margin: 0;
+    padding: 20px;
+    background-color: #f4f6f9;
+    color: #333;
+}
+
+.container {
+    max-width: 1200px;
+    margin: auto;
+}
+
+h1 {
+    text-align: center;
+    margin-bottom: 30px;
+    font-weight: 600;
+    color: #222;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: #ffffff;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+}
+
+th, td {
+    padding: 12px 10px;
+    text-align: center;
+    border: 1px solid #e0e0e0;
+}
+
+thead th {
+    position: sticky;
+    top: 0;
+    background-color: #4f6d7a;
+    z-index: 1;
+    color: #ffffff;
+}
+
+tr:nth-child(even) {
+    background-color: #f9f9f9;
+}
+
+tr:hover {
+    background-color: #eef4f8;
+}
+
+.highlight {
+    background-color: #4dd0e1;
+    color: white;
+    font-weight: 600;
+    border: 1px solid #3ac5d2;
+    border-radius: 4px;
+}
+
+
+.week-range {
+    text-align: center;
+    font-size: 18px;
+    margin-bottom: 20px;
+    color: #444;
+    font-weight: 500;
+}
+
+.week-controls {
+    text-align: center;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    margin-bottom: 20px;
+    gap: 10px;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+
+.week-controls button {
+    font-size: 20px;
+    padding: 5px 10px;
+    margin: 0 10px;
+    cursor: pointer;
+}
+
+
+.table-container {
+    max-height: 600px; /* Choisis la hauteur que tu veux */
+    overflow-y: auto;
+}
+
+
+
+
+
+
+button {
+    background-color: #4f6d7a;
+    color: white;
+    border: none;
+    padding: 10px 16px;
+    margin: 5px;
+    border-radius: 6px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+button:hover {
+    background-color: #3e5965;
+}
+
+button:active {
+    transform: scale(0.97);
+}
+
+
+
+#semaine-affichage {
+    font-size: 20px;
+    font-weight: 600;
+    color: #4f6d7a;
+    background-color: #e0f7fa;
+    padding: 12px 20px;
+    border-radius: 8px;
+    text-align: center;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+    margin: 20px auto;
+    max-width: 675px;
+}
